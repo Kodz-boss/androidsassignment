@@ -33,10 +33,10 @@ com.example.todoapp-room-runtime-2.6.1-31 C:\Users\kodio\.gradle\caches\transfor
 com.example.todoapp-customview-poolingcontainer-1.0.0-32 C:\Users\kodio\.gradle\caches\transforms-3\e8497bdec0414eabdb25d840318f0315\transformed\customview-poolingcontainer-1.0.0\res
 com.example.todoapp-lifecycle-runtime-2.7.0-33 C:\Users\kodio\.gradle\caches\transforms-3\ea30b609df618f4e74dee63f0d18e4ed\transformed\lifecycle-runtime-2.7.0\res
 com.example.todoapp-lifecycle-livedata-core-2.7.0-34 C:\Users\kodio\.gradle\caches\transforms-3\f67a6b648c14e178932f97b4651c1340\transformed\lifecycle-livedata-core-2.7.0\res
-com.example.todoapp-pngs-35 C:\Users\kodio\Desktop\clarksonisafool\app\build\generated\res\pngs\debug
-com.example.todoapp-resValues-36 C:\Users\kodio\Desktop\clarksonisafool\app\build\generated\res\resValues\debug
-com.example.todoapp-packageDebugResources-37 C:\Users\kodio\Desktop\clarksonisafool\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.todoapp-packageDebugResources-38 C:\Users\kodio\Desktop\clarksonisafool\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.todoapp-merged_res-39 C:\Users\kodio\Desktop\clarksonisafool\app\build\intermediates\merged_res\debug
-com.example.todoapp-debug-40 C:\Users\kodio\Desktop\clarksonisafool\app\src\debug\res
-com.example.todoapp-main-41 C:\Users\kodio\Desktop\clarksonisafool\app\src\main\res
+com.example.todoapp-pngs-35 C:\Users\kodio\Desktop\androidsassignment\app\build\generated\res\pngs\debug
+com.example.todoapp-resValues-36 C:\Users\kodio\Desktop\androidsassignment\app\build\generated\res\resValues\debug
+com.example.todoapp-packageDebugResources-37 C:\Users\kodio\Desktop\androidsassignment\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.todoapp-packageDebugResources-38 C:\Users\kodio\Desktop\androidsassignment\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.todoapp-merged_res-39 C:\Users\kodio\Desktop\androidsassignment\app\build\intermediates\merged_res\debug
+com.example.todoapp-debug-40 C:\Users\kodio\Desktop\androidsassignment\app\src\debug\res
+com.example.todoapp-main-41 C:\Users\kodio\Desktop\androidsassignment\app\src\main\res
