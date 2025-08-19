@@ -1,0 +1,7 @@
+C:\Users\kodio\Desktop\clarksonisafool\app\src\main\java\com\example\todoapp\data\TodoDao.kt
+C:\Users\kodio\Desktop\clarksonisafool\app\src\main\java\com\example\todoapp\data\TodoDatabase.kt
+C:\Users\kodio\Desktop\clarksonisafool\app\src\main\java\com\example\todoapp\viewmodel\TodoViewModel.kt
+C:\Users\kodio\Desktop\clarksonisafool\app\src\main\java\com\example\todoapp\data\Todo.kt
+C:\Users\kodio\Desktop\clarksonisafool\app\src\main\java\com\example\todoapp\adapter\TodoAdapter.kt
+C:\Users\kodio\Desktop\clarksonisafool\app\src\main\java\com\example\todoapp\MainActivity.kt
+C:\Users\kodio\Desktop\clarksonisafool\app\src\main\java\com\example\todoapp\repository\TodoRepository.kt

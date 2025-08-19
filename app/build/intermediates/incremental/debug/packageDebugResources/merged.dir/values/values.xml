@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="background">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="card_background">#FFF5F5F5</color>
+    <color name="completed_todo">#FF757575</color>
+    <color name="error">#FFB00020</color>
+    <color name="on_background">#FF000000</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_secondary">#FF000000</color>
+    <color name="on_surface">#FF000000</color>
+    <color name="primary">#FF6200EE</color>
+    <color name="primary_variant">#FF3700B3</color>
+    <color name="priority_high">#FFFF5252</color>
+    <color name="priority_low">#FF81C784</color>
+    <color name="priority_medium">#FFFFB74D</color>
+    <color name="secondary">#FF03DAC5</color>
+    <color name="secondary_variant">#FF018786</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add_todo">Add Todo</string>
+    <string name="app_name">Todo App</string>
+    <string name="cancel">Cancel</string>
+    <string name="custom_date">Custom Date</string>
+    <string name="delete">Delete</string>
+    <string name="edit_todo">Edit Todo</string>
+    <string name="enter_title">Please enter a title</string>
+    <string name="high_priority">High</string>
+    <string name="low_priority">Low</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="mark_incomplete">Mark as Incomplete</string>
+    <string name="medium_priority">Medium</string>
+    <string name="next_week">Next Week</string>
+    <string name="no_todos">No todos yet. Add your first todo!</string>
+    <string name="save">Save</string>
+    <string name="select_date">Select Date</string>
+    <string name="today">Today</string>
+    <string name="todo_added">Todo added successfully</string>
+    <string name="todo_deleted">Todo deleted successfully</string>
+    <string name="todo_description">Description</string>
+    <string name="todo_due_date">Due Date</string>
+    <string name="todo_priority">Priority</string>
+    <string name="todo_title">Title</string>
+    <string name="todo_updated">Todo updated successfully</string>
+    <string name="tomorrow">Tomorrow</string>
+    <style name="Theme.TodoApp" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+        
+    </style>
+</resources>

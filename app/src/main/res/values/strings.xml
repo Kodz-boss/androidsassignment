@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Todo App</string>
+    <string name="add_todo">Add Todo</string>
+    <string name="edit_todo">Edit Todo</string>
+    <string name="todo_title">Title</string>
+    <string name="todo_description">Description</string>
+    <string name="todo_priority">Priority</string>
+    <string name="todo_due_date">Due Date</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="mark_completed">Mark as Completed</string>
+    <string name="mark_incomplete">Mark as Incomplete</string>
+    <string name="high_priority">High</string>
+    <string name="medium_priority">Medium</string>
+    <string name="low_priority">Low</string>
+    <string name="no_todos">No todos yet. Add your first todo!</string>
+    <string name="todo_added">Todo added successfully</string>
+    <string name="todo_updated">Todo updated successfully</string>
+    <string name="todo_deleted">Todo deleted successfully</string>
+    <string name="enter_title">Please enter a title</string>
+    <string name="select_date">Select Date</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="next_week">Next Week</string>
+    <string name="custom_date">Custom Date</string>
+</resources>
+
